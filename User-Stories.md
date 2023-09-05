@@ -110,19 +110,19 @@
 
 # Future Implementations
 
-## 3. Favorites
+## 3. ReadAlready
 
-### Creating Favorites
+### Creating ReadAlready
 
-* As a logged in user, I want to be able to favorite an existing book.
+* As a logged in user, I want to be able to add an existing book to my list of books read.
   * When I'm on the `/books/:id` page and `/books` page:
-    * I can use a button to favorite a book.
+    * I can use a button to add it to my list of read books.
 
-### Viewing Favorites
+### Viewing ReadAlready
 
-* As a logged in, I want to be able to view my favorite books. 
-  * When I'm on the `/books/favorites` page:
-    * I can view the books I've favorited.
+* As a logged in, I want to be able to view my books I've already read. 
+  * When I'm on the `/books/read` page:
+    * I can view the books I've read.
 
 
 ## 4. Tags
