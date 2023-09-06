@@ -29,6 +29,7 @@
 
 * Users can mark a book as read.
 * Users can view the books they've read.
+* Users can delete a book from their read list.
 
 ## 5. Tags
 
