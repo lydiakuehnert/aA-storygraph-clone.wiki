@@ -25,7 +25,7 @@
 
 # Future Implementation
 
-## 4. Ready Already
+## 4. Read Already
 
 * Users can mark a book as read.
 * Users can view the books they've read.
