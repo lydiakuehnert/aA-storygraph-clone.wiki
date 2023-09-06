@@ -148,6 +148,12 @@
 
 * Users should be able to search for products by the book name, tag, and author name  of a book in a search bar on the `/books` page.
 
+## 6. AWS
+
+### Images
+
+* Users should be able to add images for books and profile pictures using AWS.
+
 
 
 
